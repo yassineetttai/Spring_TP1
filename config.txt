@@ -1,2 +1,0 @@
-net.ettai.extension.DaoImplV2
-net.ettai.metier.MetierImplV2
